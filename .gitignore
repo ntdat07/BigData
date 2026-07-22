@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Du lieu sinh ra tu dong (co the tao lai bang script)
+data/orders.jsonl
+data/sku_attrs.tsv
+data/job1_sku_result/
+data/job2_thuoc_tinh_result/
+data/job3_thoi_gian_result/
+data/job4_mua_kem_result/
+data/job5_khach_hang_result/
+
+# Log chay job
+job1_run.log
+job2_run.log
+job3_run.log
+job4_run.log
+job5_run.log
+
+# Streamlit
+.streamlit/secrets.toml
